@@ -62,3 +62,4 @@ Set up one saved output profile before your first real batch and stick to it. Ha
 Simpleocr Pro is a product name used here for descriptive purposes. Windows is a trademark of Microsoft Corporation. Feature names and behavior described reflect the desktop edition and may differ between releases.
 
 <!-- m:b638e7419a -->
+
